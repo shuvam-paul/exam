@@ -1,0 +1,353 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body
+{
+    font-family: 'Poppins', ;
+    background-color: #1f003f;
+}
+.navbar
+{
+    padding: 20px 10%;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+.nav-links
+{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    text-decoration:none;
+}
+.nav-links a
+{
+color:whitesmoke;
+text-decoration:none;
+font-size: 18px;
+font-weight: 500;
+transition: 0.3s;
+}
+ul li a:hover
+{
+    color: #ff4c60;
+}
+.icon .first{
+    color: whitesmoke;
+}
+.icon .second
+{
+    color:#f949c8;
+}
+button
+{
+    padding: 10px 20px;
+   
+    border: none;
+    background-color: #F94AC9;
+    color: whitesmoke;
+    cursor: pointer;
+    
+}
+button:hover
+{
+    background-color: #f11ab8;
+}
+header
+{
+    background: url("images/bg.jpg") no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+section{
+    width: 100%;
+    display: flex;
+    justify-content: ;
+    align-items: center;
+    color: whitesmoke;
+    /* text-align: center; */
+    flex-direction: row;
+    gap: 20px;
+}
+.group
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 50px 10%;
+    font-size: 20px;
+    font-weight: 600;
+}
+.group div
+{
+    color: #b382de;
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+.sndpg
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0 10%;
+}
+.sndpg .middle
+{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.sndpg .middle .un{
+    font-size: 50px;
+    font-weight: 600;
+    color:#b382de;
+}
+.sndpg .middle .date{
+    font-weight: 600;
+    color:#a6cc49;
+}
+.sndpg .middle .met{
+    font-size: 50px;
+    font-weight: 600;
+    color:#b382de;
+}
+.first-page .left
+{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
+    gap: 20px;
+    padding: 0 10%;
+}
+.first-page .a
+{
+    font-size: 50px;
+    font-weight: 600;
+    color:#f949c8
+}
+.first-page .b
+{
+    font-size: 50px;
+    font-weight: 600;
+    color:#bcf645;
+}
+.sndpg .middle .more
+{
+    background-color:whitesmoke;
+    color:grey;
+    font-weight: 600;}
+.sndpg .middle .more:hover{
+    background-color: #464245;
+    color:whitesmoke;
+}
+.first-page .c
+{
+    font-size: 50px;
+    font-weight: 600;
+    color:white;
+}
+.first-page img
+{
+    flex: 1;
+    max-width: 500px;
+    max-height: 500px;
+}
+section p
+{
+    font-size: 20px;
+    font-weight: 500;
+    color: whitesmoke;
+    max-width: 600px;
+}
+section button
+{
+    font-size: 18px;
+    font-weight: 500;
+}
+section button:hover
+{
+    background-color: #f11ab8;
+}
+section .first-page .a, .first-page .b, .first-page .c
+{
+    animation: text 3s ease-in-out infinite;
+}
+section .first-page button
+{
+    margin-top: 20px;
+}
+.speakers
+{   display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 50px 10%;
+    text-align: center;
+}
+.speakers .cards
+{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.speakers .card{
+    display: flex;
+    flex-direction: column;
+    padding: 50px 10%;
+    color: whitesmoke;
+    text-align: center;
+
+}
+.speakers .card img
+{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.Threedays
+{
+    background-color: #290052;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 10%;
+    gap: 20px;
+    text-align: center;
+}
+.Threedays .text1
+{
+    font-size: 50px;
+    font-weight: 600;
+    color:#b382de;
+    line-height: 1.2;
+}
+.Threedays .text2
+{
+    font-size: 20px;
+    font-weight: 500;
+    color: whitesmoke;
+    max-width: 800px;
+}
+.Threedays .box
+{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.Threedays .box div
+{
+    background-color: #F94AC9;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+}
+.sponsers 
+{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 10%;
+    text-align: center;
+}
+.sponsers div
+{
+    background-color: #290052;
+    padding: 20px 40px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 600;
+    color: whitesmoke;
+}
+.prizes
+{
+    background-color: #290052;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 10%;
+    gap: 20px;
+    text-align: center;
+}
+footer
+{
+    background-color: #1f003f;
+    color: whitesmoke;
+    padding: 20px 10%;
+    margin-top: 50px;
+    font-size: larger;
+}
+footer .cpy
+{
+    text-align: center;
+    margin-top: 0px;
+}
+@media screen and (max-width: 768px)
+{
+    .navbar
+    {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .sndpg
+    {
+        flex-direction: column;
+        text-align: center;
+    }
+    .first-page
+    {
+        flex-direction: column;
+        text-align: center;
+    }
+    .first-page img
+    {
+        max-width: 300px;
+        max-height: 300px;
+    }
+    .speakers .cards
+    {
+        flex-direction: column;
+    }
+    .Threedays .box
+    {
+        flex-direction: column;
+    }
+    .sponsers
+    {
+        flex-direction: column;
+    }
+    
+}
